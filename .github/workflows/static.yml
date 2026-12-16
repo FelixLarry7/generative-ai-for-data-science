@@ -1,0 +1,40 @@
+name: Publish MetricScholar reader companion
+on:
+  push:
+    branches: [main]
+    paths:
+      - GAILM-Quarto-1.0.0.zip
+      - GAILM-Quarto-1.0.0.sha256
+      - .github/workflows/static.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate archives and extract only the reader website
+        run: |
+          sha256sum -c GAILM-Quarto-1.0.0.sha256
+          sha256sum -c GAILM-Companion.sha256
+          unzip -q GAILM-Quarto-1.0.0.zip 'docs/*'
+          cmp GAILM-Companion.zip docs/downloads/GAILM-Companion.zip
+          test -s docs/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - name: Publish reader website
+        id: deployment
+        uses: actions/deploy-pages@v4
