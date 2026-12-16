@@ -9,17 +9,14 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
+    outputs:
+      bundle: ${{ steps.label.outputs.bundle }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,10 +28,27 @@ jobs:
           unzip -q GAILM-Quarto-1.0.0.zip 'docs/*'
           cmp GAILM-Companion.zip docs/downloads/GAILM-Companion.zip
           test -s docs/index.html
-      - uses: actions/configure-pages@v5
+          test -s docs/lab.html
+          test -s docs/assets/python/pyodide.asm.wasm
+      - name: Identify this website build
+        id: label
+        run: echo "bundle=reader-${{ github.run_id }}-${{ github.run_attempt }}" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
         with:
+          name: ${{ steps.label.outputs.bundle }}
           path: docs
-      - name: Publish reader website
+  deploy:
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publish the verified reader website
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.build.outputs.bundle }}
