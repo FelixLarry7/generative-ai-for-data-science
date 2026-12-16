@@ -17,15 +17,19 @@ The lab loads a bundled Python runtime on first use. It runs locally with a 12-s
 
 ### Reader release and citation
 
+**Version 1.1.1 · Zenodo DOI [10.5281/zenodo.25303130](https://doi.org/10.5281/zenodo.25303130)**
+
+Essilfie, F. L. (2026). *Generative AI and large language models for data science: Theory, engineering, and applied projects* (First-edition reader companion, Version 1.1.1) [Computer software]. MetricScholar Press Ltd. [https://doi.org/10.5281/zenodo.25303130](https://doi.org/10.5281/zenodo.25303130)
+
 [Studies and reproducible results](https://felixlarry7.github.io/generative-ai-for-data-science/studies.html) · [Original version 1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.25298598) · [Citation](CITATION.cff) · [Terms](TERMS.txt)
 
-The reader archive contains 25 notebooks, 50 Python listings, seven mathematical checks and six project protocols. The browser exercises extend the website. The original reader archive and the DOI are unchanged.
+The reader archive contains 25 notebooks, 50 Python listings, seven mathematical checks and six project protocols. The browser exercises extend the website. Keep the [version 1.1.1 checksum](https://felixlarry7.github.io/generative-ai-for-data-science/downloads/GAILM-Companion-1.1.1.sha256) with your results.
 
 ### Website source
 
 [Download the Quarto site bundle](GAILM-Quarto-1.0.0.zip) · [Verify the site bundle](GAILM-Quarto-1.0.0.sha256)
 
-The website build uses the existing first-edition bundle name. The current [reader archive](https://felixlarry7.github.io/generative-ai-for-data-science/downloads/GAILM-Companion-1.1.1.zip) is version 1.1.1. The unversioned ZIP at repository root is the original version 1.0.0 preserved for comparison with the DOI record.
+The website build uses the existing first-edition bundle name. The current [reader archive](https://felixlarry7.github.io/generative-ai-for-data-science/downloads/GAILM-Companion-1.1.1.zip) is version 1.1.1. The unversioned ZIP at repository root is the original version 1.0.0 preserved for comparison with the original Zenodo record.
 
 
 The website archive contains the Quarto sources and the prebuilt static site, including the Python runtime and editor. The site serves version 1.1.1 alongside the archived first release. The website can be updated independently. Extract the archive before using the instructions below.
@@ -41,9 +45,9 @@ Report a reproducible issue using the chapter, version and expected and observed
 
 ## Version history
 
-Version 1.1.1 · 16 December 2026 · GitHub Pages links and updated citation metadata. The computational study files and results are unchanged.
+Version 1.1.1 · 16 December 2026 · GitHub Pages links and a [version-specific Zenodo DOI](https://doi.org/10.5281/zenodo.25303130). The computational study files and results are unchanged.
 
-Version 1.1.0 · 16 December 2026 · Integrated training, retrieval and local service tests, six applied studies and corrected Chapter 23 input validation. The DOI identifies 1.0.0 only.
+Version 1.1.0 · 16 December 2026 · Integrated training, retrieval and local service tests, six applied studies and corrected Chapter 23 input validation. Use the 1.1.0 checksum when reproducing this earlier revision.
 
 Version 1.0.0 · 16 December 2026 · First release of the 25 laboratories, six project protocols, seven numerical checks and reproduction records.
 

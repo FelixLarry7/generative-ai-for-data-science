@@ -1,8 +1,10 @@
 cff-version: 1.2.0
-message: "Cite the companion version used. Acknowledge original sources separately."
+message: "Cite the version 1.1.1 reader archive using its Zenodo DOI. Acknowledge original sources separately."
 type: software
 title: "Generative AI and Large Language Models for Data Science: Theory, Engineering, and Applied Projects — First-edition reader companion"
 version: "1.1.1"
+doi: "10.5281/zenodo.25303130"
+repository-code: "https://github.com/FelixLarry7/generative-ai-for-data-science"
 date-released: 2026-12-16
 authors:
   - family-names: Essilfie
