@@ -2,13 +2,13 @@ cff-version: 1.2.0
 message: "Cite the companion version used. Acknowledge original sources separately."
 type: software
 title: "Generative AI and Large Language Models for Data Science: Theory, Engineering, and Applied Projects — First-edition reader companion"
-version: "1.1.0"
+version: "1.1.1"
 date-released: 2026-12-16
 authors:
   - family-names: Essilfie
     given-names: Felix Larry
-url: "https://metricscholar-generative-ai.fessilfie8.chatgpt.site/"
-license-url: "https://metricscholar-generative-ai.fessilfie8.chatgpt.site/terms.html"
+url: "https://felixlarry7.github.io/generative-ai-for-data-science/"
+license-url: "https://felixlarry7.github.io/generative-ai-for-data-science/terms.html"
 abstract: "Python laboratories, reproducible notebooks, worksheets, numerical checks, controlled transformer experiments, measured indexing and service tests, and six applied studies for the 25 chapters of the first edition."
 keywords:
   - generative AI

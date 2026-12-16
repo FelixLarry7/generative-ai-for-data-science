@@ -3,7 +3,7 @@
 
 Felix Larry Essilfie, PhD · MetricScholar Press Ltd. · First edition · Advanced Data Science
 
-**[Open the companion website](https://felixlarry7.github.io/generative-ai-for-data-science/)** · **[Run Python in the browser](https://felixlarry7.github.io/generative-ai-for-data-science/lab.html)** · [Download companion 1.1.0](https://felixlarry7.github.io/generative-ai-for-data-science/downloads/GAILM-Companion-1.1.0.zip)
+**[Open the companion website](https://felixlarry7.github.io/generative-ai-for-data-science/)** · **[Run Python in the browser](https://felixlarry7.github.io/generative-ai-for-data-science/lab.html)** · [Download companion 1.1.1](https://felixlarry7.github.io/generative-ai-for-data-science/downloads/GAILM-Companion-1.1.1.zip)
 
 The website, Python laboratory and downloads are public. No GitHub account, subscription or API key is required.
 
@@ -25,10 +25,10 @@ The reader archive contains 25 notebooks, 50 Python listings, seven mathematical
 
 [Download the Quarto site bundle](GAILM-Quarto-1.0.0.zip) · [Verify the site bundle](GAILM-Quarto-1.0.0.sha256)
 
-The website build uses the existing first-edition bundle name. The current [reader archive](https://felixlarry7.github.io/generative-ai-for-data-science/downloads/GAILM-Companion-1.1.0.zip) is version 1.1.0. The unversioned ZIP at repository root is the original version 1.0.0 preserved for comparison with the DOI record.
+The website build uses the existing first-edition bundle name. The current [reader archive](https://felixlarry7.github.io/generative-ai-for-data-science/downloads/GAILM-Companion-1.1.1.zip) is version 1.1.1. The unversioned ZIP at repository root is the original version 1.0.0 preserved for comparison with the DOI record.
 
 
-The website archive contains the Quarto sources and the prebuilt static site, including the Python runtime and editor. The site serves version 1.1.0 alongside the archived first release. The website can be updated independently. Extract the archive before using the instructions below.
+The website archive contains the Quarto sources and the prebuilt static site, including the Python runtime and editor. The site serves version 1.1.1 alongside the archived first release. The website can be updated independently. Extract the archive before using the instructions below.
 
 - Run `python verify.py` in the extracted folder to check the downloads and local links.
 - Run `python -m http.server 8000 --bind 127.0.0.1 --directory docs` and visit `http://127.0.0.1:8000/lab.html` to use the local lab. The runtime needs HTTP or HTTPS.
@@ -40,6 +40,8 @@ The website archive contains the Quarto sources and the prebuilt static site, in
 Report a reproducible issue using the chapter, version and expected and observed results. Remove personal information and credentials. Email books@metricscholar.com for instructor enquiries. See the [corrections page](https://felixlarry7.github.io/generative-ai-for-data-science/errata.html).
 
 ## Version history
+
+Version 1.1.1 · 16 December 2026 · GitHub Pages links and updated citation metadata. The computational study files and results are unchanged.
 
 Version 1.1.0 · 16 December 2026 · Integrated training, retrieval and local service tests, six applied studies and corrected Chapter 23 input validation. The DOI identifies 1.0.0 only.
 
